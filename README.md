@@ -105,9 +105,13 @@ Versions of this project were built against the versions of Apache Jena as shown
 
 | jena-exectracker | Apache Jena |
 |------------------|-------------|
+|            0.7.2 |      6.2.0  |
+|            0.7.1 |      6.0.0  |
 |            0.7.0 |      6.0.0  |
 
 Mixing versions may or may not work.
+
+Note on published releases: GitHub Releases exist for v0.7.0, v0.7.1 and v0.7.2 (each with the Fuseki plugin JAR attached), but only v0.7.0 and v0.7.2 were published to Maven Central — v0.7.1 is missing there. If you need artifacts for 0.7.1, use the JAR from the [v0.7.1 GitHub release](https://github.com/jenax-plus/jena-exectracker/releases/tag/v0.7.1) or build from the `v0.7.1` tag.
 
 ### Example
 
