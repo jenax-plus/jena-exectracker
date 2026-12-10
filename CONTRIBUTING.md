@@ -7,7 +7,7 @@ Thank you for your interest in contributing to Jena ExecTracker! This document p
 ### Reporting Bugs
 
 Before creating a bug report:
-- Check if the issue has already been reported in the [issue tracker](https://github.com/Scaseco/jena-exectracker/issues)
+- Check if the issue has already been reported in the [issue tracker](https://github.com/jenax-plus/jena-exectracker/issues)
 - Verify you're using the latest version
 - Include as much detail as possible
 
@@ -55,7 +55,7 @@ Feature requests are welcome! Please:
 
 ```bash
 # Clone the repository
-git clone https://github.com/Scaseco/jena-exectracker.git
+git clone https://github.com/jenax-plus/jena-exectracker.git
 cd jena-exectracker-parent
 
 # Build the project
