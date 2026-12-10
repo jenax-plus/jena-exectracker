@@ -105,6 +105,8 @@ Versions of this project were built against the versions of Apache Jena as shown
 
 | jena-exectracker | Apache Jena |
 |------------------|-------------|
+|            0.7.2 |      6.2.0  |
+|            0.7.1 |      6.0.0  |
 |            0.7.0 |      6.0.0  |
 
 Mixing versions may or may not work.
