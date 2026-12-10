@@ -30,7 +30,7 @@ The tracker will be notified of all query and update execution requests, however
   </tr>
 </table>
 
-The Fuseki Plugin is published with [releases](https://github.com/Scaseco/jena-exectracker/releases/).
+The Fuseki Plugin is published with [releases](https://github.com/jenax-plus/jena-exectracker/releases/).
 
 A complete example setup is provided in [example-setup-fuseki](example-setup-fuseki).
 
@@ -181,16 +181,16 @@ Contributions are welcome! Please read our [contributing guidelines](CONTRIBUTIN
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=Scaseco%2Fjena-exectracker&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=jenax-plus%2Fjena-exectracker&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Scaseco/jena-exectracker&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Scaseco/jena-exectracker&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Scaseco/jena-exectracker&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jenax-plus/jena-exectracker&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jenax-plus/jena-exectracker&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jenax-plus/jena-exectracker&type=date&legend=top-left" />
  </picture>
 </a>
 
 ## Contact
 
-* Issue tracker: https://github.com/Scaseco/jena-exectracker/issues
+* Issue tracker: https://github.com/jenax-plus/jena-exectracker/issues
 * Author: [Claus Stadler](http://aksw.org/ClausStadler)
 

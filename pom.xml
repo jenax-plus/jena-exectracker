@@ -11,9 +11,9 @@
 	<name>Jena ExecTracker - Parent</name>
 	<description>SPARQL Execution Tracking for Apache Jena - ARQ and Fuseki</description>
 
-	<url>https://github.com/Scaseco/jena-exectracker</url>
+	<url>https://github.com/jenax-plus/jena-exectracker</url>
 	<issueManagement>
-		<url>https://github.com/Scaseco/jena-exectracker/issues</url>
+		<url>https://github.com/jenax-plus/jena-exectracker/issues</url>
 		<system>GitHub</system>
 	</issueManagement>
 	<licenses>
@@ -24,10 +24,10 @@
 		</license>
 	</licenses>
 	<scm>
-		<url>https://github.com/Scaseco/jena-exectracker</url>
-		<connection>scm:git:git://github.com/Scaseco/jena-exectracker.git</connection>
+		<url>https://github.com/jenax-plus/jena-exectracker</url>
+		<connection>scm:git:git://github.com/jenax-plus/jena-exectracker.git</connection>
 		<developerConnection>
-			scm:git:git@github.com:Scaseco/jena-exectracker.git</developerConnection>
+			scm:git:git@github.com:jenax-plus/jena-exectracker.git</developerConnection>
 		<tag>HEAD</tag>
 	</scm>
 	<developers>
